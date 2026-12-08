@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXORA - Découverte de jeux</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="logo">NEXORA<span>.</span></div>
+
+  <nav>
+    <a href="#">Accueil</a>
+    <a href="#discover">Découvrir</a>
+    <a href="#favorites">❤️ Mes favoris</a>
+    <a href="#categories">Catégories</a>
+  </nav>
+
+  <input
+    type="text"
+    id="gameSearch"
+    class="search"
+    placeholder="Rechercher un jeu..."
+  >
+</header>
+
+<main>
+
+  <section class="hero">
+    <p class="tag">LE GAMING AUTREMENT</p>
+
+    <h1>
+      Découvrez les jeux<br>
+      que vous ne connaissez pas encore.
+    </h1>
+
+    <p class="subtitle">
+      Des dizaines de jeux à découvrir,
+      réunis au même endroit.
+    </p>
+
+    <a href="#discover" class="cta">
+      Explorer les jeux →
+    </a>
+  </section>
+
+  <section id="discover" class="discover">
+
+    <section class="featured">
+      <div class="featured-content">
+        <span class="featured-label">⭐ JEU DE LA SEMAINE</span>
+        <h2>Against the Storm</h2>
+
+        <p>
+          Construisez des colonies dans un monde ravagé
+          par des tempêtes et gérez vos ressources.
+        </p>
+
+        <a href="https://store.steampowered.com/app/1336490/" target="_blank">
+          Découvrir le jeu →
+        </a>
+      </div>
+    </section>
+
+    <p class="tag">NOTRE SÉLECTION</p>
+    <h2>Des jeux à découvrir.</h2>
+
+    <div class="filters" id="categories">
+      <button class="filter active" data-filter="all">Tous</button>
+      <button class="filter" data-filter="gestion">Gestion</button>
+      <button class="filter" data-filter="strategie">Stratégie</button>
+      <button class="filter" data-filter="survie">Survie</button>
+      <button class="filter" data-filter="aventure">Aventure</button>
+      <button class="filter" data-filter="action">Action</button>
+      <button class="filter" data-filter="horreur">Horreur</button>
+      <button class="filter" data-filter="simulation">Simulation</button>
+      <button class="filter" data-filter="construction">Construction</button>
+      <button class="filter" data-filter="exploration">Exploration</button>
+    </div>
+
+    <div class="games" id="gamesGrid"></div>
+
+  </section>
+
+  <section id="topGames" class="top-games">
+    <p class="tag">LE CLASSEMENT</p>
+    <h2>🏆 Les mieux notés</h2>
+    <div class="games" id="topGamesGrid"></div>
+  </section>
+
+  <section id="favorites" class="favorites-section">
+    <p class="tag">MA COLLECTION</p>
+    <h2>❤️ Mes favoris</h2>
+    <div class="games" id="favoritesGrid"></div>
+  </section>
+
+</main>
+
+<div id="gameModal" class="modal">
+  <div class="modal-content">
+
+    <button id="closeModal" class="close-modal">✕</button>
+
+    <img id="modalImage" src="" alt="">
+
+    <h2 id="modalTitle"></h2>
+    <p id="modalGenre"></p>
+    <p id="modalDescription"></p>
+    <p id="modalPrice">Prix et disponibilité sur Steam</p>
+
+    <a id="modalLink" href="" target="_blank">
+      Voir sur Steam →
+    </a>
+
+  </div>
+</div>
+
+<footer>
+  NEXORA © 2026 — Découvrez votre prochain jeu préféré.
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
